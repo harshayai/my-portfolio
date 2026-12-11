@@ -2,4 +2,6 @@
 A website about me
  this is my first website in html and css
 
-My name is Harsha
+My name is HarshaSai 
+I am studying in Grade 9
+orchids the international school
