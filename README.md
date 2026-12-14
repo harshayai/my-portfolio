@@ -7,3 +7,4 @@ I am studying in Grade 9
 orchids the international school
 
 i was born in india
+in Vijayawada 
